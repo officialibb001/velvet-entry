@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "VelvetEntryb42c",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "owner_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
